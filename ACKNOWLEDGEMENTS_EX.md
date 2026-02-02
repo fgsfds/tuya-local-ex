@@ -1,6 +1,7 @@
 ## Acknowledgements
 
 - [Fannangir](https://github.com/Fannangir) for assistance in supporting Tadiran Wind Air Conditioner.
+- [nitaybz](https://github.com/nitaybz) for Tadiran Inverter support.
 - [deliad2](https://github.com/deliad2) for Tadiran Wind40 Inverter support.
 - [Lionwo](https://github.com/Lionwo) for Friedrich Floating Air conditioner support.
 - [perfect-deform](https://github.com/perfect-deform) for Rapid RAM N1 Wi-Fi air conditioner support.
