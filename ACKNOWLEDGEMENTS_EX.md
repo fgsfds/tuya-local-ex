@@ -1,6 +1,7 @@
 ## Acknowledgements
 
 - [Fannangir](https://github.com/Fannangir) for assistance in supporting Tadiran Wind Air Conditioner.
+- [dormeljon](https://github.com/dormeljon) for Tadiran Mini Central Inverter (drying variant) support.
 - [nitaybz](https://github.com/nitaybz) for Tadiran Inverter support.
 - [deliad2](https://github.com/deliad2) for Tadiran Wind40 Inverter support.
 - [Lionwo](https://github.com/Lionwo) for Friedrich Floating Air conditioner support.

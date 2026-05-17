@@ -1,0 +1,173 @@
+name: Tadiran Mini Central Inverter (drying mode)
+entities:
+  - entity: climate
+    dps:
+      - id: 1
+        name: hvac_mode
+        type: boolean
+        mapping:
+          - dps_val: false
+            value: "off"
+          - dps_val: true
+            constraint: mode
+            conditions:
+              - dps_val: cooling
+                value: cool
+              - dps_val: heating
+                value: heat
+              - dps_val: auto
+                value: heat_cool
+              - dps_val: drying
+                value: dry
+              - dps_val: fan
+                value: fan_only
+              - dps_val: fan_only
+                value: fan_only
+      - id: 2
+        name: temperature
+        type: integer
+        unit: C
+        range:
+          min: 16
+          max: 32
+      - id: 3
+        name: current_temperature
+        type: integer
+        mapping:
+          - scale: 10
+      - id: 4
+        name: mode
+        type: string
+        hidden: true
+      - id: 5
+        name: fan_mode
+        type: string
+        mapping:
+          - dps_val: low
+            value: low
+          - dps_val: middle
+            value: medium
+          - dps_val: mid
+            value: medium
+          - dps_val: high
+            value: high
+          - dps_val: auto
+            value: auto
+      # DP 104, 106 and 122 distinguish the recorded #5085 payload from
+      # the voltage profile. Match the other reported DPs when available
+      # without exposing unverified readings or controls.
+      - id: 101
+        type: integer
+        name: unknown_101
+        hidden: true
+        optional: true
+      - id: 102
+        type: integer
+        name: unknown_102
+        hidden: true
+        optional: true
+      - id: 103
+        type: integer
+        name: unknown_103
+        hidden: true
+        optional: true
+      - id: 104
+        type: integer
+        name: unknown_104
+        hidden: true
+      - id: 105
+        type: string
+        name: unknown_105
+        hidden: true
+        optional: true
+      - id: 106
+        type: boolean
+        name: unknown_106
+        hidden: true
+      - id: 107
+        type: string
+        name: unknown_107
+        hidden: true
+        optional: true
+      - id: 108
+        type: string
+        name: unknown_108
+        hidden: true
+        optional: true
+      - id: 109
+        type: integer
+        name: unknown_109
+        hidden: true
+        optional: true
+      - id: 110
+        type: integer
+        name: unknown_110
+        hidden: true
+        optional: true
+      - id: 111
+        type: integer
+        name: unknown_111
+        hidden: true
+        optional: true
+      - id: 112
+        type: integer
+        name: unknown_112
+        hidden: true
+        optional: true
+      - id: 113
+        type: integer
+        name: unknown_113
+        hidden: true
+        optional: true
+      - id: 114
+        type: integer
+        name: unknown_114
+        hidden: true
+        optional: true
+      - id: 115
+        type: integer
+        name: unknown_115
+        hidden: true
+        optional: true
+      - id: 116
+        type: integer
+        name: unknown_116
+        hidden: true
+        optional: true
+      - id: 117
+        type: integer
+        name: unknown_117
+        hidden: true
+        optional: true
+      - id: 119
+        type: integer
+        name: unknown_119
+        hidden: true
+        optional: true
+      - id: 122
+        type: integer
+        name: unknown_122
+        hidden: true
+      - id: 123
+        type: integer
+        name: unknown_123
+        hidden: true
+        optional: true
+      - id: 124
+        type: integer
+        name: unknown_124
+        hidden: true
+        optional: true
+  # On this variant DP 118 is reported in tenths of a degree, not volts.
+  - entity: sensor
+    name: Outdoor temperature
+    class: temperature
+    category: diagnostic
+    dps:
+      - id: 118
+        name: sensor
+        type: integer
+        unit: C
+        optional: true
+        mapping:
+          - scale: 10

@@ -6,6 +6,7 @@
 - [Tadiran Wind40 Inverter (`dehumidify` dry mode, `med` fan speed)](custom_components/tuya_local/devices/tadiran_wind40_inverter.yaml)
 - [Tadiran Inverter (`wet` dry mode, optional vertical swing)](custom_components/tuya_local/devices/tadiran_inverter_airconditioner.yaml)
 - [Tadiran Mini Central Inverter (`dehum` dry mode, DP 118 in volts)](custom_components/tuya_local/devices/tadiran_mini_central_inverter.yaml)
+- [Tadiran Mini Central Inverter (`drying` dry mode, DP 118 in tenths of a degree Celsius)](custom_components/tuya_local/devices/tadiran_mini_central_inverter_drying.yaml)
 - Friedrich Floating Air
 - Rapid RAM N1 Wi-Fi
 - Royal Clima RCB 80 LUX
