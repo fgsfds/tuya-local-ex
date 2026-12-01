@@ -55,6 +55,7 @@
 
 ### Kitchen Appliances
 
+- JUSTBUY SV9008W sous vide circulator
 - Libhof IM-112 ice maker
 - Tuvio TMC04D5S multicooker
 - Weissgauff Alcor TC BL cooker hood

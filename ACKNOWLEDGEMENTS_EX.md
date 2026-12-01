@@ -28,4 +28,4 @@
 - [nightime7](https://github.com/nightime7) for Nisko Smart Boiler wall switch support.
 - [choopachuck](https://github.com/choopachuck) for Tuvio TMC04D5S multicooker support.
 - [Bsector](https://github.com/Bsector) for SYSD WiFi Monitor video doorbell support.
-- [kostinos](https://github.com/kostinos) for Pragma SM50WFLWWRC ceiling light support.
+- [kostinos](https://github.com/kostinos) for Pragma SM50WFLWWRC ceiling light and JUSTBUY SV9008W sous vide circulator support.
