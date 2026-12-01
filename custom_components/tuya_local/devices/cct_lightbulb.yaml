@@ -18,6 +18,9 @@ products:
   - id: bicf9yq846nbgplq
     manufacturer: Inspire
     model: Acryl CCT ceiling light
+  - id: key7crnwen4khc9v
+    manufacturer: Pragma
+    model: SM50WFLWWRC
 entities:
   - entity: light
     dps:

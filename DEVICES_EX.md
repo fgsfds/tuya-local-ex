@@ -32,6 +32,10 @@
 
 - SmartAir 13L dehumidifier
 
+### Lights
+
+- Pragma SM50WFLWWRC ceiling light
+
 ### Pet Care
 
 - Cast LB500 self-cleaning cat litter box
