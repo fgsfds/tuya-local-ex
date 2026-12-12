@@ -19,6 +19,10 @@
 - Tuvio TUH05DE
 - Timberk T-HU5-A101E-WF
 
+### Doorbells
+
+- SYSD WiFi Monitor video doorbell
+
 ### Fans
 
 - FlyFans Ceiling Fan with Light
