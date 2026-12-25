@@ -1,0 +1,162 @@
+name: Multicooker
+products:
+  - id: 79obna5z5vz9ru7d
+    manufacturer: Tuvio
+    model: TMC04D5S
+entities:
+  - entity: switch
+    dps:
+      - id: 1
+        type: boolean
+        name: switch
+
+  - entity: switch
+    name: Cooking
+    icon: "mdi:pot-steam"
+    dps:
+      - id: 2
+        type: boolean
+        name: switch
+
+  - entity: select
+    name: Cooking program
+    icon: "mdi:chef-hat"
+    dps:
+      - id: 3
+        type: string
+        name: option
+        mapping:
+          - dps_val: REHEAT
+            value: Reheat
+          - dps_val: RICE
+            value: Rice
+          - dps_val: SOUP
+            value: Soup
+          - dps_val: STEAM
+            value: Steam
+          - dps_val: BOIL
+            value: Boil
+          - dps_val: STEW
+            value: Stew
+          - dps_val: SLOW_COOK
+            value: Slow cook
+          - dps_val: FRY
+            value: Fry
+          - dps_val: BAKE
+            value: Bake
+          - dps_val: PIZZA
+            value: Pizza
+          - dps_val: PLIAF
+            value: Pilaf
+          - dps_val: YOGURT
+            value: Yogurt
+          - dps_val: BREAD
+            value: Bread
+          - dps_val: PASTA
+            value: Pasta
+          - dps_val: MILK_PORRIGE
+            value: Porridge
+          - dps_val: VACUUM
+            value: Sous vide
+          - dps_val: CAKE
+            value: Cake
+          - dps_val: DUMPLING
+            value: Dumpling
+          - dps_val: DEEP_FRY
+            value: Deep fry
+          - dps_val: DIY
+            value: Custom
+
+  - entity: number
+    name: Start delay
+    class: duration
+    dps:
+      - id: 5
+        type: integer
+        name: value
+        unit: min
+        range:
+          min: 0
+          max: 1440
+
+  - entity: time
+    translation_key: cooking_time
+    dps:
+      - id: 6
+        type: integer
+        name: minute
+        range:
+          min: 0
+          max: 720
+
+  - entity: sensor
+    translation_key: status
+    class: enum
+    dps:
+      - id: 9
+        type: string
+        name: sensor
+        mapping:
+          - dps_val: standby
+            value: standby
+          - dps_val: selectting
+            value: setting
+          - dps_val: preheat
+            value: pre_heating
+          - dps_val: cooking
+            value: cooking
+          - dps_val: warm
+            value: keeping_warm
+
+  - entity: number
+    class: temperature
+    dps:
+      - id: 18
+        type: integer
+        name: value
+        unit: C
+        range:
+          min: 30
+          max: 200
+        mapping:
+          - step: 1
+
+  - entity: lock
+    translation_key: child_lock
+    category: config
+    dps:
+      - id: 37
+        type: boolean
+        name: lock
+
+  - entity: switch
+    name: Keep warm
+    icon: "mdi:heat-wave"
+    dps:
+      - id: 101
+        type: boolean
+        name: switch
+      - id: 3
+        type: string
+        name: available
+        mapping:
+          - dps_val: REHEAT
+            value: false
+          - value: true
+
+  - entity: switch
+    translation_key: sound
+    category: config
+    dps:
+      - id: 102
+        type: boolean
+        name: switch
+
+  - entity: sensor
+    translation_key: time_remaining
+    class: duration
+    dps:
+      - id: 103
+        type: integer
+        name: sensor
+        unit: min
