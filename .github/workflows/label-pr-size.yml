@@ -7,13 +7,16 @@ jobs:
     runs-on: ubuntu-latest
     name: Check PR size
     permissions:
-      contents: write
+      contents: read
       pull-requests: write
     steps:
-      - name: Fetch code
+      - name: Fetch label configuration from the base commit
         uses: actions/checkout@v7
         with:
-          allow-unsafe-pr-checkout: true
+          ref: ${{ github.event.pull_request.base.sha }}
+          persist-credentials: false
+          sparse-checkout: .github/sizeBuckets.yml
+          sparse-checkout-cone-mode: false
       - name: Label and comment PR
         uses: boschresearch/pr-size-labeler@v5
         # Uncomment these lines if you want to use your own custom configuration
