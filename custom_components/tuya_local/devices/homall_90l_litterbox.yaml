@@ -229,6 +229,7 @@ entities:
     dps:
       - id: 21
         type: bitfield
+        name: sensor
         optional: true
         mapping:
           - dps_val: 1
