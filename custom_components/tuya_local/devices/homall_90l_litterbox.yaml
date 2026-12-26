@@ -231,6 +231,7 @@ entities:
         type: bitfield
         name: sensor
         optional: true
+        name: sensor
         mapping:
           - dps_val: 1
             value: true
