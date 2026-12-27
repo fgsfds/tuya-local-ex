@@ -596,6 +596,9 @@
             }
         },
         "number": {
+            "start_delay": {
+                "name": "Inici diferit"
+            },
             "flame_level": {
                 "name": "Nivell de flama"
             },
@@ -646,6 +649,31 @@
             }
         },
         "select": {
+            "cooking_program": {
+                "name": "Programa de cocció",
+                "state": {
+                    "reheat": "Reescalfar",
+                    "rice": "Arròs",
+                    "soup": "Sopa",
+                    "steam": "Vapor",
+                    "boil": "Bullir",
+                    "stew": "Estofar",
+                    "slow_cook": "Cocció lenta",
+                    "fry": "Fregir",
+                    "bake": "Enfornar",
+                    "pizza": "Pizza",
+                    "pilaf": "Pilaf",
+                    "yogurt": "Iogurt",
+                    "bread": "Pa",
+                    "pasta": "Pasta",
+                    "porridge": "Farinetes",
+                    "sous_vide": "A baixa temperatura",
+                    "cake": "Pastís",
+                    "dumpling": "Crestes bullides",
+                    "deep_fry": "Fregir en oli abundant",
+                    "custom": "Personalitzat"
+                }
+            },
             "currency": {
                 "name": "Moneda",
                 "state": {
@@ -1439,6 +1467,12 @@
             }
         },
         "switch": {
+            "cooking": {
+                "name": "Cocció"
+            },
+            "keep_warm": {
+                "name": "Mantenir calent"
+            },
             "timer": {
                 "name": "Temporitzador"
             },

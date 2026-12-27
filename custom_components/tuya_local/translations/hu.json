@@ -596,6 +596,9 @@
             }
         },
         "number": {
+            "start_delay": {
+                "name": "Késleltetett indítás"
+            },
             "flame_level": {
                 "name": "Lángszint"
             },
@@ -646,6 +649,31 @@
             }
         },
         "select": {
+            "cooking_program": {
+                "name": "Főzőprogram",
+                "state": {
+                    "reheat": "Újramelegítés",
+                    "rice": "Rizs",
+                    "soup": "Leves",
+                    "steam": "Gőzölés",
+                    "boil": "Forralás",
+                    "stew": "Párolás",
+                    "slow_cook": "Lassú főzés",
+                    "fry": "Sütés",
+                    "bake": "Sütés sütőben",
+                    "pizza": "Pizza",
+                    "pilaf": "Piláf",
+                    "yogurt": "Joghurt",
+                    "bread": "Kenyér",
+                    "pasta": "Tészta",
+                    "porridge": "Kása",
+                    "sous_vide": "Sous vide",
+                    "cake": "Sütemény",
+                    "dumpling": "Gombóc",
+                    "deep_fry": "Bő olajban sütés",
+                    "custom": "Egyéni"
+                }
+            },
             "currency": {
                 "name": "Pénznem",
                 "state": {
@@ -1440,6 +1468,12 @@
             }
         },
         "switch": {
+            "cooking": {
+                "name": "Főzés"
+            },
+            "keep_warm": {
+                "name": "Melegen tartás"
+            },
             "timer": {
                 "name": "Időzítő"
             },

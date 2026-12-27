@@ -596,6 +596,9 @@
             }
         },
         "number": {
+            "start_delay": {
+                "name": "Pornire întârziată"
+            },
             "flame_level": {
                 "name": "Nivel flacără"
             },
@@ -646,6 +649,31 @@
             }
         },
         "select": {
+            "cooking_program": {
+                "name": "Program de gătire",
+                "state": {
+                    "reheat": "Reîncălzire",
+                    "rice": "Orez",
+                    "soup": "Supă",
+                    "steam": "Gătire la abur",
+                    "boil": "Fierbere",
+                    "stew": "Înăbușire",
+                    "slow_cook": "Gătire lentă",
+                    "fry": "Prăjire",
+                    "bake": "Coacere",
+                    "pizza": "Pizza",
+                    "pilaf": "Pilaf",
+                    "yogurt": "Iaurt",
+                    "bread": "Pâine",
+                    "pasta": "Paste",
+                    "porridge": "Terci",
+                    "sous_vide": "Sous vide",
+                    "cake": "Prăjitură",
+                    "dumpling": "Colțunași",
+                    "deep_fry": "Prăjire în baie de ulei",
+                    "custom": "Personalizat"
+                }
+            },
             "currency": {
                 "name": "Monedă",
                 "state": {
@@ -1439,6 +1467,12 @@
             }
         },
         "switch": {
+            "cooking": {
+                "name": "Gătire"
+            },
+            "keep_warm": {
+                "name": "Menținere la cald"
+            },
             "timer": {
                 "name": "Temporizator"
             },

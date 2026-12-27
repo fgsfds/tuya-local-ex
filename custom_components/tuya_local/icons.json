@@ -450,6 +450,9 @@
             }
         },
         "number": {
+            "start_delay": {
+                "default": "mdi:clock-start"
+            },
             "flame_level": {
                 "default": "mdi:fire"
             },
@@ -511,6 +514,31 @@
             }
         },
         "select": {
+            "cooking_program": {
+                "default": "mdi:chef-hat",
+                "state": {
+                    "reheat": "mdi:microwave",
+                    "rice": "mdi:rice",
+                    "soup": "mdi:bowl-mix",
+                    "steam": "mdi:pot-steam",
+                    "boil": "mdi:pot-steam",
+                    "stew": "mdi:pot",
+                    "slow_cook": "mdi:pot",
+                    "fry": "mdi:stove",
+                    "bake": "mdi:bread-slice",
+                    "pizza": "mdi:pizza",
+                    "pilaf": "mdi:rice",
+                    "yogurt": "mdi:cow",
+                    "bread": "mdi:baguette",
+                    "pasta": "mdi:noodles",
+                    "porridge": "mdi:bowl",
+                    "sous_vide": "mdi:thermometer-water",
+                    "cake": "mdi:cake-variant",
+                    "dumpling": "mdi:bowl-mix-outline",
+                    "deep_fry": "mdi:french-fries",
+                    "custom": "mdi:food-fork-drink"
+                }
+            },
             "currency": {
                 "default": "mdi:cash",
                 "state": {
@@ -993,6 +1021,12 @@
             }
         },
         "switch": {
+            "cooking": {
+                "default": "mdi:pot-steam"
+            },
+            "keep_warm": {
+                "default": "mdi:heat-wave"
+            },
             "empty_tank": {
                 "default": "mdi:water-minus"
             },

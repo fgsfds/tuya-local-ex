@@ -43,7 +43,7 @@ entities:
           - dps_val: temp_setting
             value: heat
   - entity: switch
-    name: Keep warm
+    translation_key: keep_warm
     icon: "mdi:kettle-outline"
     dps:
       - id: 13

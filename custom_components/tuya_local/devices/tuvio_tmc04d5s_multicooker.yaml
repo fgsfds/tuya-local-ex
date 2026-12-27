@@ -11,64 +11,62 @@ entities:
         name: switch
 
   - entity: switch
-    name: Cooking
-    icon: "mdi:pot-steam"
+    translation_key: cooking
     dps:
       - id: 2
         type: boolean
         name: switch
 
   - entity: select
-    name: Cooking program
-    icon: "mdi:chef-hat"
+    translation_key: cooking_program
     dps:
       - id: 3
         type: string
         name: option
         mapping:
           - dps_val: REHEAT
-            value: Reheat
+            value: reheat
           - dps_val: RICE
-            value: Rice
+            value: rice
           - dps_val: SOUP
-            value: Soup
+            value: soup
           - dps_val: STEAM
-            value: Steam
+            value: steam
           - dps_val: BOIL
-            value: Boil
+            value: boil
           - dps_val: STEW
-            value: Stew
+            value: stew
           - dps_val: SLOW_COOK
-            value: Slow cook
+            value: slow_cook
           - dps_val: FRY
-            value: Fry
+            value: fry
           - dps_val: BAKE
-            value: Bake
+            value: bake
           - dps_val: PIZZA
-            value: Pizza
+            value: pizza
           - dps_val: PLIAF
-            value: Pilaf
+            value: pilaf
           - dps_val: YOGURT
-            value: Yogurt
+            value: yogurt
           - dps_val: BREAD
-            value: Bread
+            value: bread
           - dps_val: PASTA
-            value: Pasta
+            value: pasta
           - dps_val: MILK_PORRIGE
-            value: Porridge
+            value: porridge
           - dps_val: VACUUM
-            value: Sous vide
+            value: sous_vide
           - dps_val: CAKE
-            value: Cake
+            value: cake
           - dps_val: DUMPLING
-            value: Dumpling
+            value: dumpling
           - dps_val: DEEP_FRY
-            value: Deep fry
+            value: deep_fry
           - dps_val: DIY
-            value: Custom
+            value: custom
 
   - entity: number
-    name: Start delay
+    translation_key: start_delay
     class: duration
     dps:
       - id: 5
@@ -130,8 +128,7 @@ entities:
         name: lock
 
   - entity: switch
-    name: Keep warm
-    icon: "mdi:heat-wave"
+    translation_key: keep_warm
     dps:
       - id: 101
         type: boolean

@@ -170,7 +170,7 @@ entities:
           - dps_val: milk_powder
             value: infant_formula
   - entity: switch
-    name: Keep warm
+    translation_key: keep_warm
     category: config
     dps:
       - id: 14

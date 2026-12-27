@@ -596,6 +596,9 @@
             }
         },
         "number": {
+            "start_delay": {
+                "name": "開始予約"
+            },
             "flame_level": {
                 "name": "炎レベル"
             },
@@ -646,6 +649,31 @@
             }
         },
         "select": {
+            "cooking_program": {
+                "name": "調理プログラム",
+                "state": {
+                    "reheat": "再加熱",
+                    "rice": "炊飯",
+                    "soup": "スープ",
+                    "steam": "蒸し料理",
+                    "boil": "ゆでる",
+                    "stew": "煮込み",
+                    "slow_cook": "低速調理",
+                    "fry": "炒める",
+                    "bake": "焼く",
+                    "pizza": "ピザ",
+                    "pilaf": "ピラフ",
+                    "yogurt": "ヨーグルト",
+                    "bread": "パン",
+                    "pasta": "パスタ",
+                    "porridge": "おかゆ",
+                    "sous_vide": "低温調理",
+                    "cake": "ケーキ",
+                    "dumpling": "餃子",
+                    "deep_fry": "揚げ物",
+                    "custom": "カスタム"
+                }
+            },
             "currency": {
                 "name": "通貨",
                 "state": {
@@ -1439,6 +1467,12 @@
             }
         },
         "switch": {
+            "cooking": {
+                "name": "調理"
+            },
+            "keep_warm": {
+                "name": "保温"
+            },
             "timer": {
                 "name": "タイマー"
             },

@@ -596,6 +596,9 @@
             }
         },
         "number": {
+            "start_delay": {
+                "name": "Tunda mulai"
+            },
             "flame_level": {
                 "name": "Tingkat nyala api"
             },
@@ -646,6 +649,31 @@
             }
         },
         "select": {
+            "cooking_program": {
+                "name": "Program memasak",
+                "state": {
+                    "reheat": "Panaskan ulang",
+                    "rice": "Nasi",
+                    "soup": "Sup",
+                    "steam": "Kukus",
+                    "boil": "Rebus",
+                    "stew": "Semur",
+                    "slow_cook": "Masak perlahan",
+                    "fry": "Goreng",
+                    "bake": "Panggang",
+                    "pizza": "Pizza",
+                    "pilaf": "Pilaf",
+                    "yogurt": "Yoghurt",
+                    "bread": "Roti",
+                    "pasta": "Pasta",
+                    "porridge": "Bubur",
+                    "sous_vide": "Sous vide",
+                    "cake": "Kue",
+                    "dumpling": "Pangsit",
+                    "deep_fry": "Goreng rendam",
+                    "custom": "Kustom"
+                }
+            },
             "currency": {
                 "name": "Mata uang",
                 "state": {
@@ -1439,6 +1467,12 @@
             }
         },
         "switch": {
+            "cooking": {
+                "name": "Memasak"
+            },
+            "keep_warm": {
+                "name": "Jaga tetap hangat"
+            },
             "timer": {
                 "name": "Pengatur waktu"
             },

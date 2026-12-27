@@ -596,6 +596,9 @@
             }
         },
         "number": {
+            "start_delay": {
+                "name": "Start delay"
+            },
             "flame_level": {
                 "name": "Flame level"
             },
@@ -646,6 +649,31 @@
             }
         },
         "select": {
+            "cooking_program": {
+                "name": "Cooking program",
+                "state": {
+                    "reheat": "Reheat",
+                    "rice": "Rice",
+                    "soup": "Soup",
+                    "steam": "Steam",
+                    "boil": "Boil",
+                    "stew": "Stew",
+                    "slow_cook": "Slow cook",
+                    "fry": "Fry",
+                    "bake": "Bake",
+                    "pizza": "Pizza",
+                    "pilaf": "Pilaf",
+                    "yogurt": "Yogurt",
+                    "bread": "Bread",
+                    "pasta": "Pasta",
+                    "porridge": "Porridge",
+                    "sous_vide": "Sous vide",
+                    "cake": "Cake",
+                    "dumpling": "Dumplings",
+                    "deep_fry": "Deep fry",
+                    "custom": "Custom"
+                }
+            },
             "currency": {
                 "name": "Currency",
                 "state": {
@@ -1449,6 +1477,12 @@
             }
         },
         "switch": {
+            "cooking": {
+                "name": "Cooking"
+            },
+            "keep_warm": {
+                "name": "Keep warm"
+            },
             "timer": {
                 "name": "Timer"
             },

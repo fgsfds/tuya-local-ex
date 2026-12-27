@@ -596,6 +596,9 @@
             }
         },
         "number": {
+            "start_delay": {
+                "name": "Odložený start"
+            },
             "flame_level": {
                 "name": "Úroveň plamene"
             },
@@ -646,6 +649,31 @@
             }
         },
         "select": {
+            "cooking_program": {
+                "name": "Program vaření",
+                "state": {
+                    "reheat": "Ohřev",
+                    "rice": "Rýže",
+                    "soup": "Polévka",
+                    "steam": "Pára",
+                    "boil": "Vaření ve vodě",
+                    "stew": "Dušení",
+                    "slow_cook": "Pomalé vaření",
+                    "fry": "Smažení",
+                    "bake": "Pečení",
+                    "pizza": "Pizza",
+                    "pilaf": "Pilaf",
+                    "yogurt": "Jogurt",
+                    "bread": "Chléb",
+                    "pasta": "Těstoviny",
+                    "porridge": "Kaše",
+                    "sous_vide": "Sous vide",
+                    "cake": "Koláč",
+                    "dumpling": "Knedlíčky",
+                    "deep_fry": "Fritování",
+                    "custom": "Vlastní"
+                }
+            },
             "currency": {
                 "name": "Měna",
                 "state": {
@@ -1439,6 +1467,12 @@
             }
         },
         "switch": {
+            "cooking": {
+                "name": "Vaření"
+            },
+            "keep_warm": {
+                "name": "Udržování teploty"
+            },
             "timer": {
                 "name": "Časovač"
             },

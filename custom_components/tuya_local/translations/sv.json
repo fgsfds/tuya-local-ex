@@ -596,6 +596,9 @@
             }
         },
         "number": {
+            "start_delay": {
+                "name": "Fördröjd start"
+            },
             "flame_level": {
                 "name": "Flamnivå"
             },
@@ -646,6 +649,31 @@
             }
         },
         "select": {
+            "cooking_program": {
+                "name": "Tillagningsprogram",
+                "state": {
+                    "reheat": "Återuppvärmning",
+                    "rice": "Ris",
+                    "soup": "Soppa",
+                    "steam": "Ångkokning",
+                    "boil": "Kokning",
+                    "stew": "Gryta",
+                    "slow_cook": "Långkok",
+                    "fry": "Stekning",
+                    "bake": "Bakning",
+                    "pizza": "Pizza",
+                    "pilaf": "Pilaff",
+                    "yogurt": "Yoghurt",
+                    "bread": "Bröd",
+                    "pasta": "Pasta",
+                    "porridge": "Gröt",
+                    "sous_vide": "Sous vide",
+                    "cake": "Tårta",
+                    "dumpling": "Dumplings",
+                    "deep_fry": "Fritering",
+                    "custom": "Anpassad"
+                }
+            },
             "currency": {
                 "name": "Valuta",
                 "state": {
@@ -1440,6 +1468,12 @@
             }
         },
         "switch": {
+            "cooking": {
+                "name": "Tillagning"
+            },
+            "keep_warm": {
+                "name": "Varmhållning"
+            },
             "timer": {
                 "name": "Timer"
             },

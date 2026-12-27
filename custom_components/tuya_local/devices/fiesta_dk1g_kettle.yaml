@@ -150,7 +150,7 @@ entities:
           - dps_val: f
             value: fahrenheit
   - entity: switch
-    name: Keep warm
+    translation_key: keep_warm
     icon: "mdi:kettle"
     dps:
       - id: 13
