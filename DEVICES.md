@@ -941,6 +941,7 @@ of device.
 - Generic triple and quad switches (confirmed with Songam wall switches)
 - Generic triple and quad switches with timers (confirmed with Pearl Xystec USB hub)
 - Generic quad powerstrip with USB and power monitoring (confirmed with EKF Connect Pro)
+- Generic multi (up to 6) outlet power strip with power monitoring on dps 21-23 and optionally energy on 101
 - Simple switch - a switch only, can be a fallback for many other unsupported devices, to allow just power to be switched on/off.
 - Simple switch with timer - a single switch and timer, will probably work for a lot of smart switches that are not covered by the more advanced configs above.
 - Simple switch with timer v2 - the above with timer moved from dp 11 to 9, confirmed with a Nexxt 220V smart switch.
@@ -1444,6 +1445,7 @@ port and password.
 - Kogan KAWHTNOSLPA white noise sleep aid
 - Konlen SNT957W-TDE E3S temperature alarm
 - Konlen/Rockson WF96L water level controller
+- LDA Technology ACJ-620W gas alarm
 - LiveFine P30 pill dispenser
 - Madimack InverChlor pool salt and mineral chlorinator
 - Madimack InverFlow Pro pool pump (also AquaForte Inverter VSP, Aquagem Inverpro)
