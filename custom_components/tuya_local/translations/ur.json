@@ -596,6 +596,9 @@
             }
         },
         "number": {
+            "start_delay": {
+                "name": "تاخیر سے آغاز"
+            },
             "flame_level": {
                 "name": "شعلے کی سطح"
             },
@@ -646,6 +649,31 @@
             }
         },
         "select": {
+            "cooking_program": {
+                "name": "پکانے کا پروگرام",
+                "state": {
+                    "reheat": "دوبارہ گرم کریں",
+                    "rice": "چاول",
+                    "soup": "سوپ",
+                    "steam": "بھاپ میں پکانا",
+                    "boil": "ابالنا",
+                    "stew": "دم پخت",
+                    "slow_cook": "آہستہ پکانا",
+                    "fry": "تلنا",
+                    "bake": "بیک کرنا",
+                    "pizza": "پزا",
+                    "pilaf": "پلاؤ",
+                    "yogurt": "دہی",
+                    "bread": "روٹی",
+                    "pasta": "پاستا",
+                    "porridge": "دلیہ",
+                    "sous_vide": "سو ویڈ",
+                    "cake": "کیک",
+                    "dumpling": "ڈمپلنگ",
+                    "deep_fry": "گہرے تیل میں تلنا",
+                    "custom": "اپنی مرضی"
+                }
+            },
             "currency": {
                 "name": "کرنسی",
                 "state": {
@@ -1439,6 +1467,12 @@
             }
         },
         "switch": {
+            "cooking": {
+                "name": "کھانا پکانا"
+            },
+            "keep_warm": {
+                "name": "گرم رکھیں"
+            },
             "timer": {
                 "name": "ٹائمر"
             },

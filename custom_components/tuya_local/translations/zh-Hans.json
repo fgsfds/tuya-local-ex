@@ -596,6 +596,9 @@
             }
         },
         "number": {
+            "start_delay": {
+                "name": "延迟启动"
+            },
             "flame_level": {
                 "name": "火焰级别"
             },
@@ -646,6 +649,31 @@
             }
         },
         "select": {
+            "cooking_program": {
+                "name": "烹饪程序",
+                "state": {
+                    "reheat": "再加热",
+                    "rice": "米饭",
+                    "soup": "汤",
+                    "steam": "蒸",
+                    "boil": "煮",
+                    "stew": "炖",
+                    "slow_cook": "慢炖",
+                    "fry": "煎炒",
+                    "bake": "烘焙",
+                    "pizza": "披萨",
+                    "pilaf": "抓饭",
+                    "yogurt": "酸奶",
+                    "bread": "面包",
+                    "pasta": "意面",
+                    "porridge": "粥",
+                    "sous_vide": "低温慢煮",
+                    "cake": "蛋糕",
+                    "dumpling": "饺子",
+                    "deep_fry": "油炸",
+                    "custom": "自定义"
+                }
+            },
             "currency": {
                 "name": "货币",
                 "state": {
@@ -1439,6 +1467,12 @@
             }
         },
         "switch": {
+            "cooking": {
+                "name": "烹饪"
+            },
+            "keep_warm": {
+                "name": "保温"
+            },
             "timer": {
                 "name": "定时器"
             },

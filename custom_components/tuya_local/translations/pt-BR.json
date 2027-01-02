@@ -596,6 +596,9 @@
             }
         },
         "number": {
+            "start_delay": {
+                "name": "Início programado"
+            },
             "flame_level": {
                 "name": "Nível da chama"
             },
@@ -646,6 +649,31 @@
             }
         },
         "select": {
+            "cooking_program": {
+                "name": "Programa de cozimento",
+                "state": {
+                    "reheat": "Reaquecer",
+                    "rice": "Arroz",
+                    "soup": "Sopa",
+                    "steam": "Vapor",
+                    "boil": "Ferver",
+                    "stew": "Ensopado",
+                    "slow_cook": "Cozimento lento",
+                    "fry": "Fritar",
+                    "bake": "Assar",
+                    "pizza": "Pizza",
+                    "pilaf": "Pilafe",
+                    "yogurt": "Iogurte",
+                    "bread": "Pão",
+                    "pasta": "Massa",
+                    "porridge": "Mingau",
+                    "sous_vide": "Sous vide",
+                    "cake": "Bolo",
+                    "dumpling": "Bolinhos",
+                    "deep_fry": "Fritura por imersão",
+                    "custom": "Personalizado"
+                }
+            },
             "currency": {
                 "name": "Moeda",
                 "state": {
@@ -1439,6 +1467,12 @@
             }
         },
         "switch": {
+            "cooking": {
+                "name": "Cozinhar"
+            },
+            "keep_warm": {
+                "name": "Manter aquecido"
+            },
             "timer": {
                 "name": "Temporizador"
             },

@@ -12,7 +12,7 @@ entities:
         type: boolean
         name: switch
   - entity: switch
-    name: Cooking
+    translation_key: cooking
     icon: "mdi:toaster-oven"
     dps:
       - id: 2
@@ -174,7 +174,7 @@ entities:
         type: boolean
         name: switch
   - entity: switch
-    name: Keep warm
+    translation_key: keep_warm
     icon: "mdi:heat-wave"
     dps:
       - id: 101

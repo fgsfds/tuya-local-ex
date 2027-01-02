@@ -596,6 +596,9 @@
             }
         },
         "number": {
+            "start_delay": {
+                "name": "Startverzögerung"
+            },
             "flame_level": {
                 "name": "Flammenstufe"
             },
@@ -646,6 +649,31 @@
             }
         },
         "select": {
+            "cooking_program": {
+                "name": "Kochprogramm",
+                "state": {
+                    "reheat": "Aufwärmen",
+                    "rice": "Reis",
+                    "soup": "Suppe",
+                    "steam": "Dampfgaren",
+                    "boil": "Kochen in Wasser",
+                    "stew": "Schmoren",
+                    "slow_cook": "Langsam garen",
+                    "fry": "Braten",
+                    "bake": "Backen",
+                    "pizza": "Pizza",
+                    "pilaf": "Pilaw",
+                    "yogurt": "Joghurt",
+                    "bread": "Brot",
+                    "pasta": "Nudeln",
+                    "porridge": "Brei",
+                    "sous_vide": "Sous-vide",
+                    "cake": "Kuchen",
+                    "dumpling": "Teigtaschen",
+                    "deep_fry": "Frittieren",
+                    "custom": "Benutzerdefiniert"
+                }
+            },
             "currency": {
                 "name": "Währung",
                 "state": {
@@ -1439,6 +1467,12 @@
             }
         },
         "switch": {
+            "cooking": {
+                "name": "Kochen"
+            },
+            "keep_warm": {
+                "name": "Warmhalten"
+            },
             "timer": {
                 "name": "Timer"
             },

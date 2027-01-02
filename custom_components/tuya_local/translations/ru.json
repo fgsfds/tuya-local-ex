@@ -596,6 +596,9 @@
             }
         },
         "number": {
+            "start_delay": {
+                "name": "Отложенный старт"
+            },
             "flame_level": {
                 "name": "Уровень пламени"
             },
@@ -646,6 +649,31 @@
             }
         },
         "select": {
+            "cooking_program": {
+                "name": "Программа приготовления",
+                "state": {
+                    "reheat": "Разогрев",
+                    "rice": "Рис",
+                    "soup": "Суп",
+                    "steam": "Пар",
+                    "boil": "Варка",
+                    "stew": "Тушение",
+                    "slow_cook": "Томление",
+                    "fry": "Жарка",
+                    "bake": "Выпечка",
+                    "pizza": "Пицца",
+                    "pilaf": "Плов",
+                    "yogurt": "Йогурт",
+                    "bread": "Хлеб",
+                    "pasta": "Паста",
+                    "porridge": "Каша",
+                    "sous_vide": "Су-вид",
+                    "cake": "Торт",
+                    "dumpling": "Пельмени",
+                    "deep_fry": "Фритюр",
+                    "custom": "Пользовательский"
+                }
+            },
             "currency": {
                 "name": "Валюта",
                 "state": {
@@ -1449,6 +1477,12 @@
             }
         },
         "switch": {
+            "cooking": {
+                "name": "Готовка"
+            },
+            "keep_warm": {
+                "name": "Подогрев"
+            },
             "timer": {
                 "name": "Таймер"
             },

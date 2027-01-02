@@ -203,7 +203,7 @@ entities:
           - dps_val: "2"
             value: done
   - entity: switch
-    name: Keep warm
+    translation_key: keep_warm
     icon: "mdi:heat-wave"
     dps:
       - id: 102

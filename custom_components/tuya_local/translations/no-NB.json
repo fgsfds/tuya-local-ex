@@ -596,6 +596,9 @@
             }
         },
         "number": {
+            "start_delay": {
+                "name": "Forsinket start"
+            },
             "flame_level": {
                 "name": "Flammenivå"
             },
@@ -646,6 +649,31 @@
             }
         },
         "select": {
+            "cooking_program": {
+                "name": "Matlagingsprogram",
+                "state": {
+                    "reheat": "Oppvarming",
+                    "rice": "Ris",
+                    "soup": "Suppe",
+                    "steam": "Damping",
+                    "boil": "Koking",
+                    "stew": "Gryterett",
+                    "slow_cook": "Langtidskoking",
+                    "fry": "Steking",
+                    "bake": "Baking",
+                    "pizza": "Pizza",
+                    "pilaf": "Pilaff",
+                    "yogurt": "Yoghurt",
+                    "bread": "Brød",
+                    "pasta": "Pasta",
+                    "porridge": "Grøt",
+                    "sous_vide": "Sous vide",
+                    "cake": "Kake",
+                    "dumpling": "Dumplings",
+                    "deep_fry": "Frityrsteking",
+                    "custom": "Egendefinert"
+                }
+            },
             "currency": {
                 "name": "Valuta",
                 "state": {
@@ -1439,6 +1467,12 @@
             }
         },
         "switch": {
+            "cooking": {
+                "name": "Matlaging"
+            },
+            "keep_warm": {
+                "name": "Hold varm"
+            },
             "timer": {
                 "name": "Timer"
             },
